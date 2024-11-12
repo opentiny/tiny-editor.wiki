@@ -1,3 +1,5 @@
+stackblitz: https://stackblitz.com/edit/vitejs-vite-quwkzn?file=src%2FApp.vue&terminal=dev
+
 <details>
   <summary>Fluent Editor Playground（点击展开）</summary>
   <p>
