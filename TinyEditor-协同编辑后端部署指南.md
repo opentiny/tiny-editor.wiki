@@ -2,7 +2,12 @@
 
 参考：[collaborative-editing-backend](https://github.com/opentiny/tiny-editor/tree/main/packages/collaborative-editing-backend)
 
+## 命令方式部署
+
 安装 MongoDB（Ubuntu）：
 ```
 wget https://fastdl.mongodb.org/linux/mongodb-linux-x86_64-ubuntu2404-8.2.3.tgz
 ```
+
+## Docker 容器方式部署
+
