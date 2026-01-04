@@ -4,7 +4,7 @@
 
 ## 命令方式部署
 
-安装 MongoDB（Ubuntu）：
+安装 MongoDB（Ubuntu 24）：
 
 ```bash
 sudo apt install -y mongodb-enterprise \
@@ -14,4 +14,49 @@ mongodb-enterprise-tools=8.0.*
 ```
 
 ## Docker 容器方式部署
+
+安装 Docker（Ubuntu 24）：
+
+```bash
+sudo apt install docker-ce docker-ce-cli containerd.io docker-buildx-plugin docker-compose-plugin
+```
+
+安装完会自动启动。
+
+验证是否启动成功：
+
+```bash
+sudo systemctl status docker
+```
+
+通过 Hello World 验证：
+```bash
+sudo docker run hello-world
+```
+
+如果拉不下来 hello-world，需要配置 Docker 国内镜像源：
+```bash
+vi /etc/docker/daemon.json
+```
+
+写入以下内容：
+
+```json
+{
+  "registry-mirrors": [
+    "https://docker.m.daocloud.io",
+    "https://doublezonline.cloud",
+    "https://dockerhub.icu"
+  ]
+}
+```
+
+配置完重启下：
+
+```bash
+sudo systemctl daemon-reload
+sudo systemctl restart docker
+```
+
+
 
