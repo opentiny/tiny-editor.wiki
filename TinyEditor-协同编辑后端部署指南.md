@@ -5,9 +5,8 @@
 ## 命令方式部署
 
 安装 MongoDB（Ubuntu）：
-```
-# wget https://fastdl.mongodb.org/linux/mongodb-linux-x86_64-ubuntu2404-8.2.3.tgz
 
+```bash
 sudo apt install -y mongodb-enterprise \
 mongodb-enterprise-server=8.0.* \
 mongodb-mongosh \
