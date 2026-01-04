@@ -15,6 +15,8 @@ mongodb-enterprise-tools=8.0.*
 
 ## Docker 容器方式部署
 
+### 安装和启动 Docker
+
 安装 Docker（Ubuntu 24）：
 
 ```bash
@@ -57,6 +59,14 @@ vi /etc/docker/daemon.json
 sudo systemctl daemon-reload
 sudo systemctl restart docker
 ```
+
+### 通过 docker 启动 TinyEditor 协同编辑后端服务
+
+```bash
+docker compose up
+```
+
+
 
 
 
