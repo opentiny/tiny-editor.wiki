@@ -35,7 +35,7 @@ import { FULL_TOOLBAR } from '@opentiny/fluent-editor'
 
 ## 可配置特性
 
-以下特性默认不开启，可按需引入和配置
+以下特性默认不开启，可按需引入和配置：
 
 - `table-up` 表格，依赖 `quill-table-up`
 - `syntax` 代码块高亮，依赖 `highlight.js`
