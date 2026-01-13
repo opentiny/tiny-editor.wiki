@@ -27,9 +27,11 @@ import { FULL_TOOLBAR } from '@opentiny/fluent-editor'
 
 ## 默认特性
 
-除了 Quill 的全部特性外，TinyEditor 默认支持以下特性（只需要配置工具栏菜单就能生效，不需要配置 module，不需要安装依赖）：
+除了 Quill 的全部特性外，TinyEditor 默认支持以下特性：
 
 - 格式刷，对应 toolbar 配置 `format-painter`
+
+> 默认支持的意思是：只需要配置工具栏菜单就能生效，不需要配置 module，不需要安装依赖
 
 ## 可配置特性
 
