@@ -1,3 +1,27 @@
+## Webpack + Vue2 项目(一般是 Vue CLI 创建的项目)报错：Module parse failed: Unexpected token
+
+报错信息：
+
+```
+./node_modules/@opentiny/fluent-editor/node_modules/quill/themes/bubble.js 13:18
+Module parse failed: Unexpected token (13:18)
+You may need an appropriate loader to handle this file type, currently no loaders are configured to process this file.
+| class BubbleTooltip extends BaseTootip    
+```
+
+报错原因：
+> @opentiny/fluent-editor 依赖 quill，Quill 使用 ES6+ 语法编写 默认情况下，Webpack 不会对 node_modules 中的文件进行转译
+
+解决方案：
+
+在 `vue.config.js` 中添加：
+
+```javascript
+module.exports = {
+  transpileDependencies: ['@opentiny/fluent-editor', 'quill']
+}
+```
+
 ## Angular 项目中使用 @opentiny/fluent-editor 报错
 
 Angular 项目中使用 TinyEditor，未配置 screenshot 模块，执行 `npm start` 本地启动报错，报错信息：
@@ -39,3 +63,4 @@ declare module 'html2canvas' {
 ```
 
 > 由于未开启 screenshot 功能，因此不需要安装 html2canvas
+
