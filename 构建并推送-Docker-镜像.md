@@ -1,3 +1,5 @@
+## 配置国内 Docker 镜像源
+
 ```
 sudo vi /etc/docker/daemon.json
 ```
@@ -13,10 +15,14 @@ sudo vi /etc/docker/daemon.json
 }
 ```
 
+## 重启 Docker
+
 ```
 sudo systemctl daemon-reload
 sudo systemctl restart docker
 ```
+
+## 构建并推动 Docker 镜像
 
 ```
 docker run --privileged --rm tonistiigi/binfmt --install all
