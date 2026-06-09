@@ -25,3 +25,7 @@ docker buildx create --use --name multiarch
 
 docker buildx build --platform linux/amd64,linux/arm64 -t 你的dockerhub名字/collaborative-editor-backend:latest . --push
 ```
+
+```
+docker pull node:alpine
+```
