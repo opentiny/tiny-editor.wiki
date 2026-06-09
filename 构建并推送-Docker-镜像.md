@@ -32,6 +32,10 @@ docker buildx create --use --name multiarch
 docker buildx build --platform linux/amd64,linux/arm64 -t 你的dockerhub名字/collaborative-editor-backend:latest . --push
 ```
 
+## 如果拉取 `node:22-alpine` 失败
+
+手动执行以下命令：
+
 ```
 docker pull node:22-alpine
 ```
