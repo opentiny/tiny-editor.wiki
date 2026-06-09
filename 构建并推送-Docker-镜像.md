@@ -27,5 +27,5 @@ docker buildx build --platform linux/amd64,linux/arm64 -t 你的dockerhub名字/
 ```
 
 ```
-docker pull node:alpine
+docker pull node:22-alpine
 ```
